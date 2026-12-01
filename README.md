@@ -27,29 +27,6 @@
 
 ---
 
-### GitHub Activity & Achievements
-
-<div align="center">
-
-<!-- 3. 活動推移グラフ（指定した好きな色で描画） -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IRUMI163&bg_color=FED6E3&color=D05880&line=38A3A5&point=D05880&area=true&hide_border=true" width="100%" alt="IRUMI163's Activity Graph" />
-
-<br /><br />
-
-<!-- 4. 連続アクティビティ（ストリーク）カード -->
-<img src="https://streak-stats.demolab.com?user=IRUMI163&theme=borderless&background=FED6E3&border=A8EDEA&stroke=D05880&ring=38A3A5&fire=D05880&currStreakNum=333333&sideNums=333333&dates=555555" alt="GitHub Streak" />
-
-<br /><br />
-
-<!-- 5. トロフィー表示 -->
-<img src="https://github-profile-trophy.vercel.app/?username=IRUMI163&theme=flat&margin-w=10&margin-h=10&no-bg=true" alt="GitHub Trophies" />
-
-</div>
-
-<br />
-
----
-
 <div align="center">
 
 <!-- 6. 訪問者カウンター -->
